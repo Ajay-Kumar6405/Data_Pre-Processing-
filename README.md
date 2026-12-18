@@ -33,7 +33,6 @@ The dataset contains information about retail customers, including:
 
 - Python
 - Pandas
-- NumPy
 - Scikit-learn
 - Jupyter Notebook
 
